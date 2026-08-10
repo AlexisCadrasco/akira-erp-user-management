@@ -1,0 +1,10 @@
+.filtersContainer {
+  display: flex;
+  gap: var(--spacing-3);
+  flex-wrap: wrap;
+}
+
+.filtersContainer > * {
+  flex: 1;
+  min-width: 200px;
+}
